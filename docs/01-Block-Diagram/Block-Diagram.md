@@ -113,7 +113,7 @@ individual subsystem validation.
 
 ## Physical Implementation
 
-![Individual Cliff Detection Prototype](prototype.png)
+![Individual Cliff Detection Prototype](Screenshot2026-12-14221557.png)
 
 The physical prototype consists of the fabricated Cliff
 Detection PCB, PIC18F57Q43 Curiosity Nano, external
