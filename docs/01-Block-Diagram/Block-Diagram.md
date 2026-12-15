@@ -1,68 +1,137 @@
 ---
-title: Individal Block Diagram
+title: Individual Block Diagram
 tags:
-- tag1
-- tag2
+  - Cliff Detection
+  - RAS304
 ---
-
 
 ## Overview
 
-The Cliff Detection Subsystem is designed to prevent the robot from driving off elevated surfaces. It uses two TCRT5000 reflective infrared sensors connected to a Microchip PIC18F57Q43 Curiosity Nano.
+The Cliff Detection Subsystem is designed to detect elevated
+surfaces and potential cliff hazards using two TCRT5000
+reflective infrared sensors and a PIC18F57Q43 Curiosity Nano
+microcontroller.
 
-The microcontroller monitors reflected infrared light from the ground and communicates potential cliff hazards to the master controller.
+The subsystem measures reflected infrared light, processes
+analog voltage readings, and provides visual feedback
+through debugging LEDs.
 
 ## Power Source
 
 - 3S Li-ion battery (9–12.6 V) or 9 V bench adapter
 - J1 barrel jack
-- 750 mA fuse (proposed)
+- Input fuse protection
 - LM2940CT-5.0 voltage regulator
 - Regulated 5 V power supply
 - USB connection for programming and debugging
+- Common ground connection
 
-The Curiosity Nano's external power connection must be configured according to Microchip's hardware requirements.
-
-## Controller
+## Microcontroller
 
 **Microchip PIC18F57Q43 Curiosity Nano**
 
 | Pin | Function |
 |---|---|
-| RA0 / ANA0 | Left TCRT5000 analog input |
-| RA1 / ANA1 | Right TCRT5000 analog input |
-| RD0 | Left infrared LED control |
-| RD1 | Right infrared LED control |
-| RB0 | UART2 transmit (proposed) |
-| RB1 | UART2 receive (proposed) |
+| RA0 | Left TCRT5000 analog input |
+| RA1 | Right TCRT5000 analog input |
+| RA5 | Yellow debugging LED |
+| RA6 | Red debugging LED |
+| RA7 | Debugging pushbutton |
+| VTG | External target power |
 | GND | Common ground |
 
 ## Sensors
 
-The subsystem uses two TCRT5000 reflective infrared sensors, positioned on the left and right sides of the robot.
+The subsystem uses two TCRT5000 reflective infrared sensors.
+Each sensor contains an infrared LED and a phototransistor.
 
-Each sensor contains an infrared LED and phototransistor. The LED emits infrared light toward the ground, while the phototransistor detects reflected light.
+The infrared LEDs receive power through 220 Ω
+current-limiting resistors.
 
-The sensor outputs are read through the Curiosity Nano's analog-to-digital converter.
+The phototransistors produce analog voltage signals based
+on the amount of reflected infrared light detected.
 
-## Team Interfaces
-
-The subsystem communicates with the master controller through Connector 4 using UART2.
-
-The ribbon cable carries UART transmit, receive, and common ground connections. Exact connector pin assignments must be confirmed with the team.
+The microcontroller reads these signals through RA0 and RA1
+using its 12-bit analog-to-digital converter (ADC).
 
 ## Block Diagram
 
-![ImageAltTitle](block-diagram.png)
+```mermaid
+flowchart TD
+    A["External Power Supply"] --> B["J1 Barrel Jack"]
+    B --> C["Fuse Protection"]
+    C --> D["LM2940CT-5.0 Regulator"]
+    D --> E["Regulated 5 V Supply"]
+
+    E --> F["Left TCRT5000"]
+    E --> G["Right TCRT5000"]
+    E --> H["PIC18F57Q43 Curiosity Nano"]
+
+    F -->|RA0 Analog Input| H
+    G -->|RA1 Analog Input| H
+
+    H -->|RA5| I["Yellow Debug LED"]
+    H -->|RA6| J["Red Debug LED"]
+
+    K["Debug Pushbutton"] -->|RA7| H
+
+    H --> L["USB Serial Monitoring"]
+    H -.-> M["USART1 - Not Tested"]
+
+    style H fill:#172554,stroke:#5271ff,color:#ffffff
+    style I fill:#423608,stroke:#eab308,color:#ffffff
+    style J fill:#450a0a,stroke:#ef4444,color:#ffffff
+    style M stroke-dasharray:5 5
+```
 
 ## Functional Description
 
-Power enters the subsystem through the J1 barrel jack and passes through fuse protection and a 5 V voltage regulator.
+Power enters the subsystem through the J1 barrel jack,
+passes through fuse protection, and is regulated to 5 V.
 
-The two TCRT5000 sensors continuously monitor reflected infrared light from the ground.
+The two TCRT5000 sensors emit infrared light and detect
+reflections from the surface underneath the robot.
 
-The Curiosity Nano reads the sensor signals through RA0 and RA1 and compares them against calibrated thresholds.
+The PIC18F57Q43 reads the analog voltage signals through
+RA0 and RA1. The 12-bit ADC converts these signals into
+digital values ranging from 0 to 4095.
 
-When either sensor detects a possible loss of ground, the Curiosity Nano sends a cliff warning to the master controller through UART2.
+The software compares the sensor readings against calibrated
+voltage thresholds to determine safe and unsafe conditions.
 
-The master controller can then command the motor subsystem to stop or change direction.
+The yellow and red LEDs provide visual feedback during
+individual subsystem testing.
+
+USB serial monitoring through PuTTY displays ADC values,
+calculated voltages, and sensor detection status.
+
+## Communication Interface
+
+USART1 was intended for external communication.
+However, USART1 communication was not tested during
+individual subsystem validation.
+
+## Physical Implementation
+
+![Individual Cliff Detection Prototype](prototype.png)
+
+The physical prototype consists of the fabricated Cliff
+Detection PCB, PIC18F57Q43 Curiosity Nano, external
+TCRT5000 sensors, resistors, debugging LEDs, and jumper wires.
+
+The sensors were connected using a breadboard to allow
+hardware troubleshooting, voltage measurements, and
+individual sensor calibration.
+
+## Individual Testing
+
+Individual subsystem testing focused on:
+
+- Analog voltage measurements
+- ADC functionality
+- Infrared sensor response
+- Safe and unsafe detection thresholds
+- LED debugging outputs
+- USB serial monitoring through PuTTY
+
+USART1 communication was not validated.
