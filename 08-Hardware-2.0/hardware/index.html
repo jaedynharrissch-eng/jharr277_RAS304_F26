@@ -1042,15 +1042,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#1-removal-of-sensor-capacitors" class="md-nav__link">
+  <a href="#1-removal-of-tcrt5000-capacitors" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. Removal of Sensor Capacitors
+        1. Removal of TCRT5000 Capacitors
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="1. Removal of Sensor Capacitors">
+    <nav class="md-nav" aria-label="1. Removal of TCRT5000 Capacitors">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1070,10 +1070,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-future-hardware-improvements" class="md-nav__link">
+  <a href="#2-increased-distance-between-tcrt5000-sensors" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. Future Hardware Improvements
+        2. Increased Distance Between TCRT5000 Sensors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Increased Distance Between TCRT5000 Sensors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#expected-improvements_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Expected Improvements
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-hardware-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Hardware Comparison
       
     </span>
   </a>
@@ -1081,10 +1109,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-verification-plan" class="md-nav__link">
+  <a href="#4-proposed-block-diagram" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Verification Plan
+        4. Proposed Block Diagram
       
     </span>
   </a>
@@ -1092,10 +1120,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#conclusion" class="md-nav__link">
+  <a href="#5-verification-plan" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Conclusion
+        5. Verification Plan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Conclusion
       
     </span>
   </a>
@@ -1156,15 +1195,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#1-removal-of-sensor-capacitors" class="md-nav__link">
+  <a href="#1-removal-of-tcrt5000-capacitors" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. Removal of Sensor Capacitors
+        1. Removal of TCRT5000 Capacitors
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="1. Removal of Sensor Capacitors">
+    <nav class="md-nav" aria-label="1. Removal of TCRT5000 Capacitors">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1184,10 +1223,38 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-future-hardware-improvements" class="md-nav__link">
+  <a href="#2-increased-distance-between-tcrt5000-sensors" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. Future Hardware Improvements
+        2. Increased Distance Between TCRT5000 Sensors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Increased Distance Between TCRT5000 Sensors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#expected-improvements_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Expected Improvements
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-hardware-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Hardware Comparison
       
     </span>
   </a>
@@ -1195,10 +1262,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-verification-plan" class="md-nav__link">
+  <a href="#4-proposed-block-diagram" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Verification Plan
+        4. Proposed Block Diagram
       
     </span>
   </a>
@@ -1206,10 +1273,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#conclusion" class="md-nav__link">
+  <a href="#5-verification-plan" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Conclusion
+        5. Verification Plan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Conclusion
       
     </span>
   </a>
@@ -1291,41 +1369,162 @@
 
 <h1 id="hardware-20">Hardware 2.0</h1>
 <h2 id="overview">Overview</h2>
-<p>The second revision of the Cliff Detection Subsystem
-will focus on improving hardware reliability, simplifying
-the circuit, reducing unnecessary components, and
-improving sensor performance.</p>
-<p>The proposed modifications are based on challenges
-encountered during the assembly and debugging of the
-original PCB.</p>
-<h2 id="1-removal-of-sensor-capacitors">1. Removal of Sensor Capacitors</h2>
-<p>The original design included two capacitors associated
+<p>Hardware 2.0 represents the proposed second revision of my
+individual Cliff Detection Subsystem. The purpose of this
+revision is to improve sensor performance, simplify the
+circuit, improve PCB component placement, and increase
+the reliability of the subsystem.</p>
+<p>These modifications are based on my experience designing,
+assembling, programming, and troubleshooting the original
+PCB.</p>
+<h2 id="1-removal-of-tcrt5000-capacitors">1. Removal of TCRT5000 Capacitors</h2>
+<p>The original PCB design included two capacitors associated
 with the TCRT5000 reflective infrared sensor circuits.</p>
-<p>For Hardware 2.0, I would remove these two capacitors
-from the sensor circuits and evaluate the sensor response
-without additional hardware filtering.</p>
-<p>The firmware already implements ADC sample averaging
-and voltage hysteresis to reduce fluctuations in sensor
-readings.</p>
+<p>For Hardware 2.0, I would remove both sensor signal
+filtering capacitors to simplify the circuit and improve
+sensor response time.</p>
+<p>The firmware already implements four-sample ADC averaging
+and voltage hysteresis to help reduce fluctuations in
+sensor readings.</p>
 <h3 id="expected-improvements">Expected Improvements</h3>
 <ul>
-<li>Faster sensor response</li>
+<li>Faster sensor response time</li>
 <li>Reduced component count</li>
 <li>Simplified PCB routing</li>
 <li>Reduced manufacturing cost</li>
-<li>Easier troubleshooting</li>
+<li>Easier assembly and troubleshooting</li>
 </ul>
-<h2 id="2-future-hardware-improvements">2. Future Hardware Improvements</h2>
-<p>Additional hardware modifications will be documented
-as the original design is evaluated.</p>
-<h2 id="3-verification-plan">3. Verification Plan</h2>
-<p>The revised hardware will require testing to verify
-sensor response time, voltage stability, detection
-distance, and overall reliability.</p>
-<h2 id="conclusion">Conclusion</h2>
-<p>Hardware 2.0 represents a proposed improvement to
-the original Cliff Detection Subsystem. The revised
-design has not yet been manufactured or verified.</p>
+<p>The voltage regulator and power supply decoupling
+capacitors will remain in the circuit.</p>
+<h2 id="2-increased-distance-between-tcrt5000-sensors">2. Increased Distance Between TCRT5000 Sensors</h2>
+<p>In the original PCB design, the two TCRT5000 reflective
+infrared sensors were positioned relatively close to
+each other.</p>
+<p>For Hardware 2.0, I would increase the distance between
+the two sensors by positioning them closer to opposite
+ends of the PCB.</p>
+<p>Increasing the distance between the sensors would provide
+a wider detection area and allow each sensor to monitor
+its respective side of the robot more independently.</p>
+<h3 id="expected-improvements_1">Expected Improvements</h3>
+<ul>
+<li>Increased cliff detection coverage</li>
+<li>Improved left and right edge detection</li>
+<li>Reduced potential infrared interference</li>
+<li>Improved independent sensor readings</li>
+<li>Better detection of angled surfaces and edges</li>
+</ul>
+<p>The final sensor spacing will depend on the dimensions
+of the robot, PCB mounting location, and wheel placement.</p>
+<h2 id="3-hardware-comparison">3. Hardware Comparison</h2>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Hardware 1.0</th>
+<th>Hardware 2.0</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microcontroller</td>
+<td>PIC18F57Q43</td>
+<td>PIC18F57Q43</td>
+</tr>
+<tr>
+<td>TCRT5000 Sensors</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Sensor Filtering Capacitors</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Sensor Placement</td>
+<td>Close together</td>
+<td>Farther apart</td>
+</tr>
+<tr>
+<td>Detection Coverage</td>
+<td>Narrower</td>
+<td>Wider expected coverage</td>
+</tr>
+<tr>
+<td>Sensor Filtering</td>
+<td>Hardware and software</td>
+<td>Software</td>
+</tr>
+<tr>
+<td>IR Emitter Power</td>
+<td>External</td>
+<td>External</td>
+</tr>
+<tr>
+<td>ADC Resolution</td>
+<td>12-bit</td>
+<td>12-bit</td>
+</tr>
+<tr>
+<td>ADC Averaging</td>
+<td>4 samples</td>
+<td>4 samples</td>
+</tr>
+<tr>
+<td>Voltage Hysteresis</td>
+<td>20 mV</td>
+<td>20 mV</td>
+</tr>
+<tr>
+<td>Communication</td>
+<td>USART1</td>
+<td>USART1</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-proposed-block-diagram">4. Proposed Block Diagram</h2>
+<pre class="mermaid"><code>flowchart TD
+    A[Power Supply] --&gt; B[5V Voltage Regulator]
+    B --&gt; C[PIC18F57Q43 Curiosity Nano]
+    B --&gt; D[Left TCRT5000 IR Emitter]
+    B --&gt; E[Right TCRT5000 IR Emitter]
+
+    F[Left TCRT5000 Phototransistor] --&gt;|Analog Signal| C
+    G[Right TCRT5000 Phototransistor] --&gt;|Analog Signal| C
+
+    C --&gt;|RA5| H[Yellow Warning LED]
+    C --&gt;|RA6| I[Red Warning LED]
+    C --&gt;|USART1| J[Serial Communication]</code></pre>
+<h2 id="5-verification-plan">5. Verification Plan</h2>
+<p>The revised PCB will require additional testing to
+determine whether the proposed modifications improve
+the overall performance of the subsystem.</p>
+<p>The following characteristics will be evaluated:</p>
+<ul>
+<li>Sensor response time without filtering capacitors</li>
+<li>ADC voltage stability</li>
+<li>Infrared interference between sensors</li>
+<li>Maximum reliable detection distance</li>
+<li>Left and right cliff detection coverage</li>
+<li>Detection performance on different surface materials</li>
+<li>Detection performance at angled edges</li>
+<li>USART1 communication</li>
+<li>Overall hardware reliability</li>
+</ul>
+<p>The sensor voltage thresholds may require recalibration
+after the hardware modifications.</p>
+<h2 id="6-conclusion">6. Conclusion</h2>
+<p>Hardware 2.0 focuses on simplifying the original circuit
+and improving the physical placement of the TCRT5000
+reflective infrared sensors.</p>
+<p>Removing the two sensor filtering capacitors and
+increasing the distance between the sensors are expected
+to improve the response and detection coverage of the
+Cliff Detection Subsystem.</p>
+<p>The proposed Hardware 2.0 design has not yet been
+manufactured or tested. Additional testing will be
+required to verify the expected improvements.</p>
 
 
 
