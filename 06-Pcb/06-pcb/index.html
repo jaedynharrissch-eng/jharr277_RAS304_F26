@@ -988,6 +988,50 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#physical-pcb-assembly" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Physical PCB Assembly
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-challenges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hardware Challenges
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-hardware-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proposed Hardware Improvements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verification-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verification Status
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1206,6 +1250,50 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#physical-pcb-assembly" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Physical PCB Assembly
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-challenges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hardware Challenges
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-hardware-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proposed Hardware Improvements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verification-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verification Status
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1281,7 +1369,11 @@
 
 <h1 id="pcb-design">PCB Design</h1>
 <h2 id="cliff-detection-subsystem">Cliff Detection Subsystem</h2>
-<p>The PCB was designed in KiCad for the cliff detection subsystem. It integrates the Curiosity Nano microcontroller, infrared sensors, power circuitry, status LEDs, and connectors.</p>
+<p>The PCB was designed in KiCad for the individual Cliff
+Detection Subsystem. It integrates the PIC18F57Q43
+Curiosity Nano microcontroller, TCRT5000 reflective
+infrared sensors, power circuitry, status LEDs,
+and connectors.</p>
 <h2 id="pcb-layout">PCB Layout</h2>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../team101_cad.png" data-desc-position="bottom"><img alt="PCB Layout" src="../team101_cad.png"></a></p>
 <h2 id="design-specifications">Design Specifications</h2>
@@ -1313,10 +1405,19 @@
 <td>Board Material</td>
 <td>FR4</td>
 </tr>
+<tr>
+<td>Microcontroller</td>
+<td>PIC18F57Q43 Curiosity Nano</td>
+</tr>
+<tr>
+<td>Design Software</td>
+<td>KiCad</td>
+</tr>
 </tbody>
 </table>
 <h2 id="design-rules-check-drc">Design Rules Check (DRC)</h2>
-<p>The PCB was checked using KiCad's Design Rules Checker.</p>
+<p>The PCB was checked using KiCad's Design Rules Checker
+to identify electrical and physical design violations.</p>
 <ul>
 <li>Errors: 0</li>
 <li>Warnings: 0</li>
@@ -1324,17 +1425,51 @@
 </ul>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../harris_jaedyn_DRC.png" data-desc-position="bottom"><img alt="DRC Results" src="../harris_jaedyn_DRC.png"></a></p>
 <h2 id="design-for-manufacturing-dfm">Design for Manufacturing (DFM)</h2>
-<p>The Gerber and drill files were uploaded to JLCPCB's DFM checker to evaluate manufacturing compatibility.</p>
+<p>The Gerber and drill files were uploaded to JLCPCB's
+DFM checker to evaluate manufacturing compatibility.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../harris_jaedyn_DFM.png" data-desc-position="bottom"><img alt="DFM Results" src="../harris_jaedyn_DFM.png"></a></p>
 <h2 id="manufacturing-files">Manufacturing Files</h2>
-<p>The ZIP archive contains the Gerber and drill files required for PCB fabrication.</p>
+<p>The ZIP archive contains the Gerber and drill files
+required for PCB fabrication.</p>
 <p><a href="../Harris_Jaedyn_Team101_p3.zip">Download Gerber and Drill Files</a></p>
+<h2 id="physical-pcb-assembly">Physical PCB Assembly</h2>
+<p>The manufactured PCB was assembled with the components
+required for the individual Cliff Detection Subsystem.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../IMG_4974.jpeg" data-desc-position="bottom"><img alt="Assembled Cliff Detection PCB" src="../IMG_4974.jpeg"></a></p>
+<p><em>Figure: Hardware 1.0 physical PCB assembly.</em></p>
+<h2 id="hardware-challenges">Hardware Challenges</h2>
+<p>During assembly and troubleshooting, several areas
+were identified for potential improvement.</p>
+<ul>
+<li>Sensor circuit complexity</li>
+<li>Distance between the two TCRT5000 sensors</li>
+<li>Sensor voltage stability</li>
+<li>Component placement</li>
+<li>External power connections for the infrared emitters</li>
+</ul>
+<h2 id="proposed-hardware-improvements">Proposed Hardware Improvements</h2>
+<p>For the next hardware revision, I would remove the two
+TCRT5000 signal filtering capacitors and increase the
+distance between the infrared sensors to provide wider
+cliff detection coverage.</p>
+<p>Additional information is documented on the Hardware 2.0
+page.</p>
+<p><a href="../../08-Hardware-2.0/hardware/">Hardware 2.0</a></p>
+<h2 id="verification-status">Verification Status</h2>
+<p>The PCB was manufactured and assembled. However,
+complete subsystem validation and master controller
+communication were not verified.</p>
+<p>The proposed Hardware 2.0 improvements have not yet
+been manufactured or tested.</p>
 
 
 
 
 
 
+
+  
+  
 
 
 
