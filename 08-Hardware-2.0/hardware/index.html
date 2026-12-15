@@ -27,7 +27,7 @@
 
     
       
-        <title>Hardware - RAS 304 Data Sheet Template</title>
+        <title>Hardware 2.0 - RAS 304 Data Sheet Template</title>
       
     
     
@@ -89,6 +89,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#hardware-20" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -120,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Hardware
+              Hardware 2.0
             
           </span>
         </div>
@@ -972,6 +977,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hardware 2.0
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -980,7 +1005,7 @@
   <span class="md-ellipsis">
     
   
-    Hardware
+    Hardware 2.0
   
 
     
@@ -989,6 +1014,97 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-removal-of-sensor-capacitors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Removal of Sensor Capacitors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Removal of Sensor Capacitors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#expected-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Expected Improvements
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-future-hardware-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Future Hardware Improvements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-verification-plan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Verification Plan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusion
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1019,6 +1135,88 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-removal-of-sensor-capacitors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Removal of Sensor Capacitors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Removal of Sensor Capacitors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#expected-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Expected Improvements
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-future-hardware-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Future Hardware Improvements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-verification-plan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Verification Plan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusion
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1091,7 +1289,43 @@
   
 
 
-  <h1>Hardware</h1>
+<h1 id="hardware-20">Hardware 2.0</h1>
+<h2 id="overview">Overview</h2>
+<p>The second revision of the Cliff Detection Subsystem
+will focus on improving hardware reliability, simplifying
+the circuit, reducing unnecessary components, and
+improving sensor performance.</p>
+<p>The proposed modifications are based on challenges
+encountered during the assembly and debugging of the
+original PCB.</p>
+<h2 id="1-removal-of-sensor-capacitors">1. Removal of Sensor Capacitors</h2>
+<p>The original design included two capacitors associated
+with the TCRT5000 reflective infrared sensor circuits.</p>
+<p>For Hardware 2.0, I would remove these two capacitors
+from the sensor circuits and evaluate the sensor response
+without additional hardware filtering.</p>
+<p>The firmware already implements ADC sample averaging
+and voltage hysteresis to reduce fluctuations in sensor
+readings.</p>
+<h3 id="expected-improvements">Expected Improvements</h3>
+<ul>
+<li>Faster sensor response</li>
+<li>Reduced component count</li>
+<li>Simplified PCB routing</li>
+<li>Reduced manufacturing cost</li>
+<li>Easier troubleshooting</li>
+</ul>
+<h2 id="2-future-hardware-improvements">2. Future Hardware Improvements</h2>
+<p>Additional hardware modifications will be documented
+as the original design is evaluated.</p>
+<h2 id="3-verification-plan">3. Verification Plan</h2>
+<p>The revised hardware will require testing to verify
+sensor response time, voltage stability, detection
+distance, and overall reliability.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Hardware 2.0 represents a proposed improvement to
+the original Cliff Detection Subsystem. The revised
+design has not yet been manufactured or verified.</p>
 
 
 
@@ -1099,7 +1333,8 @@
 
 
 
-
+  
+  
 
 
 
